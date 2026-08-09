@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mundialito de Riesgos 2026 | Alcanos de Colombia</title>
+  <meta name="description" content="Álbum digital interactivo del Mundialito de Riesgos 2026 de Alcanos de Colombia." />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <script type="module" crossorigin src="./assets/index-BIED_d3-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BuK6TWxi.css">
+</head>
+<body>
+
+  <!-- Background Atmosphere with Overlay -->
+  <div class="app-background"></div>
+  <div class="app-bg-grid"></div>
+
+  <div class="app-container">
+
+    <!-- Top Fullscreen Interactive Hint -->
+    <div id="fullscreen-hint" class="fullscreen-hint">
+      <i data-lucide="mouse-pointer"></i>
+      <span>Haz clic en cualquier parte para Pantalla Completa</span>
+    </div>
+
+    <!-- Compact Floating Bottom Control Pill -->
+    <div class="floating-controls-pill">
+      <button id="btn-prev" class="pill-nav-btn" title="Página Anterior">
+        <i data-lucide="chevron-left"></i>
+      </button>
+
+      <div class="page-counter">
+        <span id="page-current">1</span>
+        <span class="counter-divider">/</span>
+        <span id="page-total">30</span>
+      </div>
+
+      <button id="btn-next" class="pill-nav-btn" title="Página Siguiente">
+        <i data-lucide="chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- Flipbook Stage -->
+    <main class="flipbook-stage">
+      <div class="flipbook-wrapper">
+        <div id="flipbook" class="st-flipbook">
+
+          <!-- PAGE 0: COVER LEFT -->
+          <div class="page page-cover-left hard">
+            <div class="page-content cover-left-content">
+              <div class="cover-left-header">
+                <img src="./assets/branding/logo_mundialito.webp" alt="Mundialito de Riesgos" class="cover-logo-left" />
+              </div>
+              <div class="cover-left-body">
+                <div class="stadium-hero-badge">
+                  <i data-lucide="trophy" class="hero-trophy-icon"></i>
+                  <span>ÁLBUM DIGITAL CORPORATIVO</span>
+                </div>
+                <h1 class="panoramic-welcome-title">MUNDIALITO<br/><span class="highlight">DE RIESGOS</span></h1>
+                <p class="panoramic-welcome-sub">Control Interno, Ética, Cumplimiento y Gestión de Riesgos</p>
+                <div class="company-badge-pill">2026 • Alcanos de Colombia S.A. E.S.P.</div>
+              </div>
+              <div class="cover-left-footer">
+                <span>Jugamos en equipo por la excelencia</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PAGE 1: COVER RIGHT -->
+          <div class="page page-cover-right hard">
+            <div class="page-content cover-right-content">
+              <!-- Stadium wallpaper right side -->
+            </div>
+          </div>
+
+          <!-- PAGE 2: ALBUM INTRO 1 -->
+          <div class="page page-intro">
+            <div class="page-content intro-content-p2">
+              <div class="intro-header-wrap">
+                <div class="page-badge">ESTRATEGIA 2026</div>
+                <h2 class="intro-heading">ESTRATEGIA CULTURA DE RIESGOS</h2>
+                <div class="intro-subheading">ÉTICA, CONTROL INTERNO Y CUMPLIMIENTO</div>
+              </div>
+              
+              <div class="quote-card-expanded">
+                <i data-lucide="shield-check" class="quote-icon-large"></i>
+                <p>"Fortaleciendo la transparencia y el compromiso de cada jugador en la cancha corporativa de Alcanos."</p>
+              </div>
+
+              <div class="intro-ball-wrapper-expanded">
+                <img src="./assets/branding/balon.webp" alt="Balón de fútbol Alcanos" class="intro-ball-hero" />
+              </div>
+
+              <div class="intro-p2-footer-expanded">
+                <span>Alcanos de Colombia S.A. E.S.P. • Gerencia de Control Interno</span>
+              </div>
+
+              <div class="page-number-footer">Página 2</div>
+            </div>
+          </div>
+
+          <!-- PAGE 3: ALBUM INTRO 2 -->
+          <div class="page page-intro">
+            <div class="page-content intro-content-p3">
+              <div class="intro-header-wrap">
+                <div class="page-badge">OBJETIVO PRINCIPAL</div>
+                <h2 class="intro-heading objective-title">EL MUNDIALITO DE RIESGOS</h2>
+              </div>
+              
+              <div class="objective-box-expanded">
+                <p>ES UNA ESTRATEGIA DE FORTALECIMIENTO DE LA <strong>CULTURA DE GESTIÓN DE RIESGOS, ÉTICA, CUMPLIMIENTO Y CONTROL INTERNO</strong>, DISEÑADA PARA PROMOVER EL APRENDIZAJE, LA PARTICIPACIÓN Y LA APROPIACIÓN DE LOS TEMAS CORPORATIVOS MEDIANTE ACTIVIDADES LÚDICAS Y COMPETITIVAS.</p>
+              </div>
+
+              <div class="objective-bottom-expanded">
+                <img src="./assets/branding/copa.webp" alt="Copa Mundialito" class="objective-copa-hero" />
+                <div class="objective-badge-text-expanded">
+                  <i data-lucide="trophy"></i>
+                  <span>¡Aprendizaje, juego limpio y cultura en equipo!</span>
+                </div>
+              </div>
+
+              <div class="page-number-footer">Página 3</div>
+            </div>
+          </div>
+
+          <!-- TEMÁTICA 1 INTRO (PAG 4) -->
+          <div class="page page-section-start section-bg-1">
+            <div class="page-content section-start-content">
+              <div class="section-badge-hero">TEMÁTICA 1</div>
+              <h2 class="section-title-hero">Regalos, donaciones, patrocinios y conflictos</h2>
+              <p class="section-desc-hero">Transparencia y prevención de conflictos de interés en cada jugada.</p>
+              <div class="page-number-footer">Página 4</div>
+            </div>
+          </div>
+
+          <!-- SECTION 1 FICHAS 1-8 -->
+          <!-- PAGE 5 (Fichas 1 & 2 + Mensajes 01 & 02) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="1" data-img="./assets/fichas/ficha_01.webp">
+                  <img src="./assets/fichas/ficha_01.webp" alt="Ficha 1" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_01.webp" alt="Mensaje 1" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_02.webp" alt="Mensaje 2" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="2" data-img="./assets/fichas/ficha_02.webp">
+                  <img src="./assets/fichas/ficha_02.webp" alt="Ficha 2" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 5</div>
+            </div>
+          </div>
+
+          <!-- PAGE 6 (Fichas 3 & 4 + Mensajes 03 & 04) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_03.webp" alt="Mensaje 3" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="3" data-img="./assets/fichas/ficha_03.webp">
+                  <img src="./assets/fichas/ficha_03.webp" alt="Ficha 3" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="4" data-img="./assets/fichas/ficha_04.webp">
+                  <img src="./assets/fichas/ficha_04.webp" alt="Ficha 4" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_04.webp" alt="Mensaje 4" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 6</div>
+            </div>
+          </div>
+
+          <!-- PAGE 7 (Fichas 5 & 6 + Mensajes 05 & 06) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="5" data-img="./assets/fichas/ficha_05.webp">
+                  <img src="./assets/fichas/ficha_05.webp" alt="Ficha 5" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_05.webp" alt="Mensaje 5" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_06.webp" alt="Mensaje 6" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="6" data-img="./assets/fichas/ficha_06.webp">
+                  <img src="./assets/fichas/ficha_06.webp" alt="Ficha 6" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 7</div>
+            </div>
+          </div>
+
+          <!-- PAGE 8 (Fichas 7 & 8 + Mensajes 07 & 08) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_07.webp" alt="Mensaje 7" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="7" data-img="./assets/fichas/ficha_07.webp">
+                  <img src="./assets/fichas/ficha_07.webp" alt="Ficha 7" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="8" data-img="./assets/fichas/ficha_08.webp">
+                  <img src="./assets/fichas/ficha_08.webp" alt="Ficha 8" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_08.webp" alt="Mensaje 8" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 8</div>
+            </div>
+          </div>
+
+          <!-- TEMÁTICA 2 INTRO (PAG 9) -->
+          <div class="page page-section-start section-bg-2">
+            <div class="page-content section-start-content">
+              <div class="section-badge-hero">TEMÁTICA 2</div>
+              <h2 class="section-title-hero">Línea ética</h2>
+              <p class="section-desc-hero">Canal confidencial y seguro para reportar situaciones de riesgo o dilemas éticos.</p>
+              <div class="page-number-footer">Página 9</div>
+            </div>
+          </div>
+
+          <!-- SECTION 2 FICHAS 9-16 -->
+          <!-- PAGE 10 (Fichas 9 & 10 + Mensajes 09 & 10) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="9" data-img="./assets/fichas/ficha_09.webp">
+                  <img src="./assets/fichas/ficha_09.webp" alt="Ficha 9" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_09.webp" alt="Mensaje 9" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_10.webp" alt="Mensaje 10" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="10" data-img="./assets/fichas/ficha_10.webp">
+                  <img src="./assets/fichas/ficha_10.webp" alt="Ficha 10" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 10</div>
+            </div>
+          </div>
+
+          <!-- PAGE 11 (Fichas 11 & 12 + Mensajes 11 & 12) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_11.webp" alt="Mensaje 11" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="11" data-img="./assets/fichas/ficha_11.webp">
+                  <img src="./assets/fichas/ficha_11.webp" alt="Ficha 11" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="12" data-img="./assets/fichas/ficha_12.webp">
+                  <img src="./assets/fichas/ficha_12.webp" alt="Ficha 12" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_12.webp" alt="Mensaje 12" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 11</div>
+            </div>
+          </div>
+
+          <!-- PAGE 12 (Fichas 13 & 14 + Mensajes 13 & 14) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="13" data-img="./assets/fichas/ficha_13.webp">
+                  <img src="./assets/fichas/ficha_13.webp" alt="Ficha 13" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_13.webp" alt="Mensaje 13" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_14.webp" alt="Mensaje 14" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="14" data-img="./assets/fichas/ficha_14.webp">
+                  <img src="./assets/fichas/ficha_14.webp" alt="Ficha 14" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 12</div>
+            </div>
+          </div>
+
+          <!-- PAGE 13 (Fichas 15 & 16 + Mensajes 15 & 16) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_15.webp" alt="Mensaje 15" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="15" data-img="./assets/fichas/ficha_15.webp">
+                  <img src="./assets/fichas/ficha_15.webp" alt="Ficha 15" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="16" data-img="./assets/fichas/ficha_16.webp">
+                  <img src="./assets/fichas/ficha_16.webp" alt="Ficha 16" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_16.webp" alt="Mensaje 16" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 13</div>
+            </div>
+          </div>
+
+          <!-- TEMÁTICA 3 INTRO (PAG 14) -->
+          <div class="page page-section-start section-bg-3">
+            <div class="page-content section-start-content">
+              <div class="section-badge-hero">TEMÁTICA 3</div>
+              <h2 class="section-title-hero">Riesgos</h2>
+              <p class="section-desc-hero">Identificación oportuna, evaluación y mitigación proactiva de riesgos corporativos.</p>
+              <div class="page-number-footer">Página 14</div>
+            </div>
+          </div>
+
+          <!-- SECTION 3 FICHAS 17-24 -->
+          <!-- PAGE 15 (Fichas 17 & 18 + Mensajes 17 & 18) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="17" data-img="./assets/fichas/ficha_17.webp">
+                  <img src="./assets/fichas/ficha_17.webp" alt="Ficha 17" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_17.webp" alt="Mensaje 17" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_18.webp" alt="Mensaje 18" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="18" data-img="./assets/fichas/ficha_18.webp">
+                  <img src="./assets/fichas/ficha_18.webp" alt="Ficha 18" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 15</div>
+            </div>
+          </div>
+
+          <!-- PAGE 16 (Fichas 19 & 20 + Mensajes 19 & 20) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_19.webp" alt="Mensaje 19" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="19" data-img="./assets/fichas/ficha_19.webp">
+                  <img src="./assets/fichas/ficha_19.webp" alt="Ficha 19" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="20" data-img="./assets/fichas/ficha_20.webp">
+                  <img src="./assets/fichas/ficha_20.webp" alt="Ficha 20" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_20.webp" alt="Mensaje 20" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 16</div>
+            </div>
+          </div>
+
+          <!-- PAGE 17 (Fichas 21 & 22 + Mensajes 21 & 22) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="21" data-img="./assets/fichas/ficha_21.webp">
+                  <img src="./assets/fichas/ficha_21.webp" alt="Ficha 21" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_21.webp" alt="Mensaje 21" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_22.webp" alt="Mensaje 22" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="22" data-img="./assets/fichas/ficha_22.webp">
+                  <img src="./assets/fichas/ficha_22.webp" alt="Ficha 22" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 17</div>
+            </div>
+          </div>
+
+          <!-- PAGE 18 (Fichas 23 & 24 + Mensajes 23 & 24) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_23.webp" alt="Mensaje 23" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="23" data-img="./assets/fichas/ficha_23.webp">
+                  <img src="./assets/fichas/ficha_23.webp" alt="Ficha 23" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="24" data-img="./assets/fichas/ficha_24.webp">
+                  <img src="./assets/fichas/ficha_24.webp" alt="Ficha 24" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_24.webp" alt="Mensaje 24" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 18</div>
+            </div>
+          </div>
+
+          <!-- TEMÁTICA 4 INTRO (PAG 19) -->
+          <div class="page page-section-start section-bg-4">
+            <div class="page-content section-start-content">
+              <div class="section-badge-hero">TEMÁTICA 4</div>
+              <h2 class="section-title-hero">Código de ética</h2>
+              <p class="section-desc-hero">Nuestros principios orientadores para mantener el juego limpio dentro y fuera de la cancha.</p>
+              <div class="page-number-footer">Página 19</div>
+            </div>
+          </div>
+
+          <!-- SECTION 4 FICHAS 25-32 -->
+          <!-- PAGE 20 (Fichas 25 & 26 + Mensajes 25 & 26) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="25" data-img="./assets/fichas/ficha_25.webp">
+                  <img src="./assets/fichas/ficha_25.webp" alt="Ficha 25" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_25.webp" alt="Mensaje 25" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_26.webp" alt="Mensaje 26" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="26" data-img="./assets/fichas/ficha_26.webp">
+                  <img src="./assets/fichas/ficha_26.webp" alt="Ficha 26" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 20</div>
+            </div>
+          </div>
+
+          <!-- PAGE 21 (Fichas 27 & 28 + Mensajes 27 & 28) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_27.webp" alt="Mensaje 27" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="27" data-img="./assets/fichas/ficha_27.webp">
+                  <img src="./assets/fichas/ficha_27.webp" alt="Ficha 27" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="28" data-img="./assets/fichas/ficha_28.webp">
+                  <img src="./assets/fichas/ficha_28.webp" alt="Ficha 28" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_28.webp" alt="Mensaje 28" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 21</div>
+            </div>
+          </div>
+
+          <!-- PAGE 22 (Fichas 29 & 30 + Mensajes 29 & 30) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="29" data-img="./assets/fichas/ficha_29.webp">
+                  <img src="./assets/fichas/ficha_29.webp" alt="Ficha 29" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_29.webp" alt="Mensaje 29" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_30.webp" alt="Mensaje 30" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="30" data-img="./assets/fichas/ficha_30.webp">
+                  <img src="./assets/fichas/ficha_30.webp" alt="Ficha 30" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 22</div>
+            </div>
+          </div>
+
+          <!-- PAGE 23 (Fichas 31 & 32 + Mensajes 31 & 32) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_31.webp" alt="Mensaje 31" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="31" data-img="./assets/fichas/ficha_31.webp">
+                  <img src="./assets/fichas/ficha_31.webp" alt="Ficha 31" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="32" data-img="./assets/fichas/ficha_32.webp">
+                  <img src="./assets/fichas/ficha_32.webp" alt="Ficha 32" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_32.webp" alt="Mensaje 32" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 23</div>
+            </div>
+          </div>
+
+          <!-- TEMÁTICA 5 INTRO (PAG 24) -->
+          <div class="page page-section-start section-bg-5">
+            <div class="page-content section-start-content">
+              <div class="section-badge-hero">TEMÁTICA 5</div>
+              <h2 class="section-title-hero">Seguridad de la Información</h2>
+              <p class="section-desc-hero">Protección de activos digitales, datos personales y ciberseguridad estratégica.</p>
+              <div class="page-number-footer">Página 24</div>
+            </div>
+          </div>
+
+          <!-- SECTION 5 FICHAS 33-40 -->
+          <!-- PAGE 25 (Fichas 33 & 34 + Mensajes 33 & 34) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="33" data-img="./assets/fichas/ficha_33.webp">
+                  <img src="./assets/fichas/ficha_33.webp" alt="Ficha 33" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_33.webp" alt="Mensaje 33" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_34.webp" alt="Mensaje 34" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="34" data-img="./assets/fichas/ficha_34.webp">
+                  <img src="./assets/fichas/ficha_34.webp" alt="Ficha 34" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 25</div>
+            </div>
+          </div>
+
+          <!-- PAGE 26 (Fichas 35 & 36 + Mensajes 35 & 36) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_35.webp" alt="Mensaje 35" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="35" data-img="./assets/fichas/ficha_35.webp">
+                  <img src="./assets/fichas/ficha_35.webp" alt="Ficha 35" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="36" data-img="./assets/fichas/ficha_36.webp">
+                  <img src="./assets/fichas/ficha_36.webp" alt="Ficha 36" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_36.webp" alt="Mensaje 36" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 26</div>
+            </div>
+          </div>
+
+          <!-- PAGE 27 (Fichas 37 & 38 + Mensajes 37 & 38) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="ficha-card-wrapper" data-ficha="37" data-img="./assets/fichas/ficha_37.webp">
+                  <img src="./assets/fichas/ficha_37.webp" alt="Ficha 37" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_37.webp" alt="Mensaje 37" class="message-card-img" />
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_38.webp" alt="Mensaje 38" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="38" data-img="./assets/fichas/ficha_38.webp">
+                  <img src="./assets/fichas/ficha_38.webp" alt="Ficha 38" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+              </div>
+              <div class="page-number-footer">Página 27</div>
+            </div>
+          </div>
+
+          <!-- PAGE 28 (Fichas 39 & 40 + Mensajes 39 & 40) -->
+          <div class="page page-fichas">
+            <div class="page-content fichas-spread">
+              <div class="fichas-grid-2x2">
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_39.webp" alt="Mensaje 39" class="message-card-img" />
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="39" data-img="./assets/fichas/ficha_39.webp">
+                  <img src="./assets/fichas/ficha_39.webp" alt="Ficha 39" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="ficha-card-wrapper" data-ficha="40" data-img="./assets/fichas/ficha_40.webp">
+                  <img src="./assets/fichas/ficha_40.webp" alt="Ficha 40" class="ficha-img" loading="lazy" />
+                  <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ver en grande</span></div>
+                </div>
+                <div class="message-card-wrapper">
+                  <img src="./assets/messages/mensaje_40.webp" alt="Mensaje 40" class="message-card-img" />
+                </div>
+              </div>
+              <div class="page-number-footer">Página 28</div>
+            </div>
+          </div>
+
+          <!-- PAGE 29: EQUIPOS -->
+          <div class="page page-equipos">
+            <div class="page-content equipos-content">
+              <div class="equipos-header">
+                <div class="section-badge">EQUIPOS</div>
+                <h2 class="equipos-title">¡Vamos campeones!</h2>
+              </div>
+              <div class="equipos-photo-wrap zoomable-equipos" data-ficha="Equipos Alcanos" data-img="./assets/branding/equipos.webp">
+                <img src="./assets/branding/equipos.webp" alt="Equipos Alcanos" class="equipos-img" />
+                <div class="zoom-overlay"><i data-lucide="zoom-in"></i><span>Ampliar Equipos HD</span></div>
+              </div>
+              <div class="equipos-footer">
+                <p>Unidos por una cultura de excelencia, integridad y cumplimiento.</p>
+              </div>
+              <div class="page-number-footer">Página 29</div>
+            </div>
+          </div>
+
+          <!-- PAGE 30: BACK COVER -->
+          <div class="page page-cover-back hard">
+            <div class="page-content cover-back-content">
+              <div class="cover-back-logo">
+                <img src="./assets/branding/logo_mundialito.webp" alt="Alcanos de Colombia" />
+              </div>
+              <h3>¡GRACIAS POR SER PARTE DEL EQUIPO!</h3>
+              <p>Gerencia de Control Interno y Cumplimiento</p>
+              <div class="back-year">2026</div>
+              <div class="back-footer-tag">Alcanos de Colombia S.A. E.S.P.</div>
+            </div>
+          </div>
+
+        </div> <!-- /#flipbook -->
+      </div> <!-- /.flipbook-wrapper -->
+    </main>
+
+  </div> <!-- /.app-container -->
+
+  <!-- Transparent Glassmorphism Zoom Modal -->
+  <div id="zoom-modal" class="zoom-modal hidden">
+    <div class="zoom-backdrop" id="zoom-backdrop"></div>
+    <div class="zoom-dialog">
+      <button id="btn-zoom-close" class="zoom-close-btn" title="Cerrar (Esc)">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="zoom-card-header">
+        <span class="zoom-ficha-badge" id="zoom-ficha-title">Ficha 1</span>
+        <span class="zoom-hint"><i data-lucide="mouse-pointer"></i> Haz clic para cerrar</span>
+      </div>
+      <div class="zoom-img-container">
+        <img id="zoom-img" src="" alt="Ficha ampliada HD" />
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
